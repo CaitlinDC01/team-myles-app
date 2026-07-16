@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <title>The Myles Mob Playbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-block">
+        <div class="brand-mark">M</div>
+        <div>
+          <div class="eyebrow">HOME OF TEAM MYLES</div>
+          <h1>The Myles Mob Playbook</h1>
+          <p>Manifest meaningful moments. Move with meaning.</p>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home">🏠 <span>Home</span></button>
+        <button class="nav-item" data-view="calendar">📅 <span>Calendar</span></button>
+        <button class="nav-item" data-view="playbook">📋 <span>Daily Playbook</span></button>
+        <button class="nav-item" data-view="braindump">🧠 <span>Brain Dump</span></button>
+        <button class="nav-item" data-view="lifelog">📖 <span>Life Log</span></button>
+        <button class="nav-item" data-view="health">❤️ <span>Health Hub</span></button>
+        <button class="nav-item" data-view="scoreboard">⭐ <span>Scoreboard</span></button>
+        <button class="nav-item" data-view="setup">⚙️ <span>Setup</span></button>
+      </nav>
+
+      <div class="sidebar-note">
+        <strong>Prototype Mode</strong>
+        <span>All entries stay in this browser unless exported.</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div>
+          <div class="eyebrow" id="pageEyebrow">TEAM DASHBOARD</div>
+          <h2 id="pageTitle">Good morning, Coach Laura</h2>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button" id="quickAddButton" title="Quick add">＋</button>
+          <div class="avatar">CL</div>
+        </div>
+      </header>
+
+      <section id="view-home" class="view active"></section>
+      <section id="view-calendar" class="view"></section>
+      <section id="view-playbook" class="view"></section>
+      <section id="view-braindump" class="view"></section>
+      <section id="view-lifelog" class="view"></section>
+      <section id="view-health" class="view"></section>
+      <section id="view-scoreboard" class="view"></section>
+      <section id="view-setup" class="view"></section>
+    </main>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog" class="modal-card" id="modalForm">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow" id="modalEyebrow">QUICK ADD</div>
+          <h3 id="modalTitle">Add something</h3>
+        </div>
+        <button class="icon-button" value="cancel" aria-label="Close">✕</button>
+      </div>
+      <div id="modalBody"></div>
+      <div class="modal-actions">
+        <button class="button secondary" value="cancel">Cancel</button>
+        <button class="button primary" id="modalSaveButton" value="default">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
